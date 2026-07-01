@@ -1,0 +1,17 @@
+.venv/
+laravel-app/.env
+laravel-app/vendor/
+laravel-app/node_modules/
+python-flask-api/venv/
+python-flask-api/__pycache__/
+python-flask-api/*.pyc
+best/
+laravel-app/artisan_out.txt
+laravel-app/storage/app/contracts/
+laravel-app/storage/app/fake-money-scans/
+laravel-app/storage/app/signatures/
+laravel-app/storage/framework/
+*.log
+*.tmp
+*.swp
+.DS_Store
